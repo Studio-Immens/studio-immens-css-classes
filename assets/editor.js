@@ -34,13 +34,6 @@
 
   (function injectDynamicCSS() {
     if (typeof document === 'undefined' || typeof siCssData === 'undefined') return;
-    var head = document.head || document.getElementsByTagName('head')[0];
-    var styleEl = head.querySelector('#si-css-dynamic');
-    if (!styleEl) {
-      styleEl = document.createElement('style');
-      styleEl.id = 'si-css-dynamic';
-      head.appendChild(styleEl);
-    }
     var css = '';
     siCssData.classes.forEach(function(c) {
       if (c.css) css += '.' + c.name + '{' + c.css + '} ';
@@ -49,7 +42,23 @@
       if (c.active) css += '.' + c.name + ':active{' + c.active + '} ';
       if (c.focus) css += '.' + c.name + ':focus{' + c.focus + '} ';
     });
-    styleEl.textContent = css;
+
+    var injectCss = function(doc) {
+      if (!doc) return;
+      var el = doc.getElementById('si-css-dynamic');
+      if (!el) {
+        el = doc.createElement('style');
+        el.id = 'si-css-dynamic';
+        doc.head.appendChild(el);
+      }
+      el.textContent = css;
+    };
+
+    injectCss(document);
+    var iframe = document.querySelector('.edit-post-visual-editor iframe, .editor-styles-wrapper iframe, iframe[name="editor-canvas"]');
+    if (iframe) {
+      try { injectCss(iframe.contentDocument || iframe.contentWindow.document); } catch(e) {}
+    }
   })();
 
   function AddCSSClassControl(settings) {
