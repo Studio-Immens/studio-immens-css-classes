@@ -29,11 +29,12 @@
 .si-classes-container {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-    gap: 12px;
+    gap: 6px;
     max-height: 400px;
     overflow-y: auto;
-    margin-top: 16px;
-    padding: 5px;
+    margin-top: 8px;
+    padding: 2px;
+    align-items: start;
 }
 
 .si-classes-container .div {
@@ -53,14 +54,18 @@
 }
 
 .si-class-card .components-card__header {
-    padding: 12px;
+    padding: 6px 10px;
     background-color: #f8f9fa;
     border-bottom: 1px solid #eee;
 }
 
 .si-class-card .components-card__body {
-    padding: 12px;
+    padding: 6px 10px;
     background-color: #f8f9fa;
+}
+
+.si-class-card {
+    align-self: start;
 }
 
 .si-class-code {
