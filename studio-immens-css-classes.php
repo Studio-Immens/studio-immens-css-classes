@@ -1,9 +1,9 @@
 <?php
 /*
-Plugin Name: ClassyBlocks — Custom CSS Classes for Gutenberg Blocks
+Plugin Name: ClassyBlocks — Custom CSS Classes, Design System & Live Preview for Gutenberg
 Plugin URI: https://studioimmens.com/classyblocks-pro/
-Description: Add custom CSS classes to Gutenberg blocks with live preview.
-Version: 2.3.4
+Description: Stop fighting with CSS. Create reusable classes with live preview, apply in one click, and ship sites faster with 9 built-in frameworks (Bootstrap, Tailwind). Zero bloat.
+Version: 2.3.5
 Requires at least:  5.8  
 Tested up to:       7.0  
 Requires PHP:       7.4
@@ -22,7 +22,7 @@ add_filter( 'wp_consent_api_registered_' . plugin_basename( __FILE__ ), '__retur
 // === FILE PRINCIPALE: studio-immens-css-classes.php ===
 define('SI_CSS_CLASS_PATH', plugin_dir_path(__FILE__));
 define('SI_CSS_CLASS_URL', plugin_dir_url(__FILE__));
-define('SI_CSS_CLASS_VERSION', '2.3.4');
+define('SI_CSS_CLASS_VERSION', '2.3.5');
 
 
 // Frameworks CSS versions
@@ -102,10 +102,94 @@ class StudioImmens_CSS_Classes {
         add_action('wp_footer', [$this, 'sicc_css_frontend']);
         add_action('admin_footer', [$this, 'sicc_css_frontend']);
 
+        // Lead capture
+        add_action('wp_ajax_sicc_lead_submit', [$this, 'sicc_lead_submit']);
+
+        // Review trigger
+        add_action('admin_notices', [$this, 'sicc_review_notice']);
+
         // Esegui la generazione e l'evaluator solo se necessario (es. attivazione o admin)
         if ( is_admin() ) {
             $this::sicc_css_framework_evaluator();
         }
+    }
+
+    public function sicc_lead_submit() {
+        check_ajax_referer('sicc_lead_nonce', 'nonce');
+        if (!current_user_can('manage_options')) {
+            wp_send_json_error('Unauthorized', 403);
+        }
+        $email = isset($_POST['email']) ? sanitize_email(wp_unslash($_POST['email'])) : '';
+        $name  = isset($_POST['name']) ? sanitize_text_field(wp_unslash($_POST['name'])) : '';
+        if (empty($email)) {
+            wp_send_json_error('Email is required.', 400);
+        }
+        $leads = get_option('sicc_leads', []);
+        $leads[] = array(
+            'name'       => $name,
+            'email'      => $email,
+            'source'     => 'classyblocks',
+            'lead_magnet'=> '10 Advanced CSS Techniques for Gutenberg',
+            'timestamp'  => current_time('mysql'),
+        );
+        update_option('sicc_leads', $leads);
+        $webhook_url = get_option('sicc_lead_webhook_url', '');
+        if (!empty($webhook_url)) {
+            wp_remote_post($webhook_url, array(
+                'body'    => array(
+                    'name'       => $name,
+                    'email'      => $email,
+                    'source'     => 'classyblocks',
+                    'lead_magnet'=> '10 Advanced CSS Techniques for Gutenberg',
+                ),
+                'timeout' => 10,
+            ));
+        }
+        wp_send_json_success(array('message' => 'Thank you! Check your email for the free guide.'));
+    }
+
+    public function sicc_register_lead_settings() {
+        register_setting('sicc_css_settings_group', 'sicc_lead_webhook_url');
+    }
+
+    public function sicc_review_notice() {
+        $screen = get_current_screen();
+        if (!$screen || strpos($screen->id, 'studioimmens-css') === false) {
+            return;
+        }
+
+        if (get_option('sicc_review_dismissed', false)) {
+            return;
+        }
+
+        if (!get_option('sicc_review_triggered', false)) {
+            $save_count = absint(get_option('sicc_css_save_count', 0));
+            if ($save_count >= 3) {
+                update_option('sicc_review_triggered', true);
+            } else {
+                return;
+            }
+        }
+
+        if (isset($_GET['sicc_dismiss_review'])) {
+            update_option('sicc_review_dismissed', true);
+            return;
+        }
+
+        $review_url = 'https://wordpress.org/support/plugin/studio-immens-css-classes/reviews/#new-post';
+        $dismiss_url = add_query_arg('sicc_dismiss_review', '1');
+        ?>
+        <div class="notice notice-info">
+            <p>
+                <strong>ClassyBlocks</strong> has helped you style your Gutenberg blocks faster.
+                If it saved you time, please leave a <strong>5-star review</strong> on WordPress.org — it helps us keep the plugin free and updated.
+            </p>
+            <p>
+                <a href="<?php echo esc_url($review_url); ?>" target="_blank" class="button button-primary">Leave a Review ★</a>
+                <a href="<?php echo esc_url($dismiss_url); ?>" style="margin-left: 10px;">I already did / Not now</a>
+            </p>
+        </div>
+        <?php
     }
 
     public function sicc_css_framework_evaluator() {

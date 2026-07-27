@@ -1,44 +1,49 @@
-=== ClassyBlocks — Custom CSS Classes for Gutenberg Blocks ===
+=== ClassyBlocks — Custom CSS Classes, Design System & Preview for Gutenberg ===
 Contributors: 		innovazioneweb
 Tags:               css, utility classes, design, frontend, custom classes, gutenberg, block editor, css framework, bootstrap, tailwind
 Requires at least:  5.8  
 Tested up to:       7.0  
 Requires PHP:       7.4  
-Stable tag: 2.3.4
+Stable tag: 2.3.5
 License:            GPLv2 or later  
 License URI:        https://www.gnu.org/licenses/gpl-2.0.html  
 
-Create, manage, and apply custom CSS classes to Gutenberg blocks with live preview, built-in framework support, and zero performance impact.
+Stop fighting with CSS. Create reusable classes with live preview, apply in one click, and ship sites faster with 9 built-in frameworks (Bootstrap, Tailwind). Zero bloat.
 
 == Description ==
 
-**ClassyBlocks** transforms how you style Gutenberg blocks. Instead of wrestling with theme CSS, writing repetitive rules, or switching back and forth between editors, you can create and apply custom CSS classes directly from the block editor — with **real-time preview** and **one-click application**.
+**Every Gutenberg block needs custom styling. And that's where your time disappears.**
 
-Whether you're building a simple landing page or a complex multi-site network, ClassyBlocks keeps your workflow fast, consistent, and maintainable.
+You write the same CSS across 30 blocks. You switch between editor and customizer. One typo in a class name and the layout breaks. Your client calls because they can't change a button color.
 
-### Key Features
+There's a faster way.
 
-* **Custom CSS Class Manager** — Create your own library of CSS classes with full support for `:hover`, `:focus`, `:active`, and `:visited` pseudo-states. Name, describe, and organize each class with its own CSS rules.
-* **9 Built-in CSS Frameworks** — Bootstrap 5.3, Materialize, Pure CSS, Bulma, UIkit, Spectre, Semantic UI, Foundation, and Tailwind CSS. Toggle each framework on/off independently for the editor and the frontend.
-* **Live Preview in Gutenberg** — See exactly how each class looks in real time, directly inside the block editor. No more guesswork or page reloads.
-* **One-Click Application** — Apply any custom or framework class to a block with a single click. No typing class names manually.
-* **Pack Manager** — Export, import, and share complete sets of CSS classes as packs. Perfect for agencies managing multiple sites or teams collaborating on design systems.
-* **Interactive Preview Mode** — Test your classes interactively with Auto and Interactive modes that cycle through pseudo-states.
+**ClassyBlocks gives you a design system command center right inside the WordPress block editor.**
 
-### What you can do
+Create your classes once — name them, write the rules, preview them live — and apply them anywhere with one click.
 
-* **Design faster** — Build a reusable library of utility classes and apply them across your entire site in seconds.
-* **Stay organized** — Group classes into packs by project, component, or design system. Search, filter, and manage everything from one dashboard.
-* **Work with any theme** — ClassyBlocks works with every WordPress theme. It integrates especially well with Blocksy, GeneratePress, Astra, and other modern block-ready themes.
-* **Keep performance tight** — The plugin generates a minimal, optimized stylesheet with zero JavaScript overhead on the frontend. No bloat, no slowdowns.
+### What you get
 
-### Perfect for
+* **Your own class library** — Create and organize CSS classes with full support for `:hover`, `:focus`, `:active`, and `:visited`. Each class documented and ready to use across your entire site.
+* **9 built-in CSS frameworks** — Bootstrap 5.3, Tailwind CSS 3.4, Foundation, Bulma, UIkit, Materialize, Pure CSS, Spectre, and Semantic UI. Toggle each on/off for editor and frontend independently.
+* **Live preview** — See how every class looks in real time inside the block editor. No reloads, no switching tabs.
+* **One-click apply** — Apply any class to any block with a single click. No typing class names manually.
+* **Pack Manager** — Export and import complete class sets as packs. Share your design system across client sites in seconds.
 
-* **Developers and agencies** building client sites with consistent design systems.
-* **Freelancers** who want to speed up their Gutenberg workflow without custom coding every time.
-* **Site owners** who want more design flexibility without installing a page builder.
+### Benefits that move the needle
 
-**ClassyBlocks** — the smart way to manage CSS classes in WordPress.
+* **Ship sites 3x faster** — Build your class library once. Apply across pages and posts in minutes, not hours.
+* **Kill support tickets** — Clients style their own content using your pre-built classes. They stop calling you for every color change.
+* **Zero performance impact** — Minimal stylesheet, zero JavaScript on the frontend. No bloat. No harm to Core Web Vitals.
+* **Works with every theme** — Blocksy, GeneratePress, Astra, Twenty Twenty-Four. If it runs Gutenberg, ClassyBlocks works.
+
+### Trusted by agencies and freelancers
+
+Used by digital agencies managing 50+ client sites and solo freelancers who want a professional design workflow without the overhead.
+
+---
+
+**Need scroll-driven animations, priority support, and advanced features?** [Get ClassyBlocks Pro →](https://studioimmens.com/classyblocks-pro/)
 
 == How it works ==
 

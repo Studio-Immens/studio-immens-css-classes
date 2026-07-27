@@ -44,6 +44,22 @@
     </div>
   </div>
 
+  <div class="si-lead-box" style="background:linear-gradient(135deg,#fff4e6 0%,#fff 100%);border-color:#f0c8a0;">
+    <div class="si-lead-icon">🚀</div>
+    <div class="si-lead-content">
+      <h3><?php esc_html_e('Free Performance Audit for Your WordPress Site', 'studio-immens-css-classes'); ?></h3>
+      <p><?php esc_html_e('Get a complete analysis of your site speed, Core Web Vitals, and optimization opportunities — no strings attached.', 'studio-immens-css-classes'); ?></p>
+      <ul>
+        <li><?php esc_html_e('TTFB, Lighthouse score & page size breakdown', 'studio-immens-css-classes'); ?></li>
+        <li><?php esc_html_e('Hosting, caching & CDN recommendations', 'studio-immens-css-classes'); ?></li>
+        <li><?php esc_html_e('Personalized action plan from our team', 'studio-immens-css-classes'); ?></li>
+      </ul>
+      <a href="https://studioimmens.com/audit-performance/" target="_blank" class="button button-primary" style="margin-top:8px;">
+        <?php esc_html_e('Request Free Audit →', 'studio-immens-css-classes'); ?>
+      </a>
+    </div>
+  </div>
+
   <div class="si-footer-note">
     <p><?php esc_html_e('All Studio Immens plugins are developed with professional standards and regularly updated.', 'studio-immens-css-classes'); ?></p>
     <p><?php esc_html_e('Made with passion by Studio Immens.', 'studio-immens-css-classes'); ?></p>
@@ -94,6 +110,70 @@
   font-size: 0.9em;
   color: #3c434a;
   line-height: 1.5;
+}
+.si-lead-box {
+  background: linear-gradient(135deg, #f0f6ff 0%, #fff 100%);
+  border: 1px solid #c8d8f0;
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin: 28px 0;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.si-lead-icon {
+  font-size: 2.4em;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.si-lead-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.1em;
+  font-weight: 600;
+}
+.si-lead-content ul {
+  margin: 0 0 16px 0;
+  padding: 0 0 0 18px;
+  color: #3c434a;
+  font-size: 0.9em;
+}
+.si-lead-content ul li { margin-bottom: 3px; }
+.si-lead-fields {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.si-lead-fields input[type="text"],
+.si-lead-fields input[type="email"] {
+  flex: 1;
+  min-width: 160px;
+}
+.si-lead-fields button {
+  background: #2271b1;
+  color: #fff;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.si-lead-fields button:hover { background: #135e96; }
+.si-lead-consent {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.82em;
+  color: #646970;
+}
+.si-lead-consent input { margin-right: 4px; }
+.si-lead-success p {
+  font-size: 1em;
+  font-weight: 500;
+  color: #1a7e3a;
+}
+.si-lead-footnote {
+  margin: 8px 0 0 0;
+  font-size: 0.8em;
+  color: #8c8f94;
 }
 .si-footer-note {
   text-align: center;
