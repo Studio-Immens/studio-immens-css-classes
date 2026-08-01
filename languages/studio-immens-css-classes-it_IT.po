@@ -1,391 +1,1271 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: ClassyBlocks\n"
-"POT-Creation-Date: 2026-05-26 10:00+0000\n"
-"PO-Revision-Date: 2026-05-26 10:00+0000\n"
-"Last-Translator: Studio Immens\n"
-"Language-Team: Italian\n"
+"Project-Id-Version: studio-immens-css-classes\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-01T11:31:10+02:00\n"
+"PO-Revision-Date: 2026-08-01T11:31:10+02:00\n"
+"Last-Translator: Studio Immens <info@studioimmens.com>\n"
+"Language-Team: Studio Immens\n"
 "Language: it_IT\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Domain: studio-immens-css-classes\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: i18n-tool\n"
 
-msgid "ClassyBlocks requires WordPress 5.0 or higher. Your version is %s."
-msgstr "ClassyBlocks richiede WordPress 5.0 o versione successiva. La tua versione %s."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "100% height of container"
+msgstr "100% dell'altezza del contenitore"
 
-msgid "ClassyBlocks"
-msgstr "ClassyBlocks"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "100% width of container"
+msgstr "100% della larghezza del contenitore"
 
-msgid "Resources"
-msgstr "Risorse"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px bottom margin"
+msgstr "Margine inferiore 16px"
 
-msgid "Settings"
-msgstr "Impostazioni"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px bottom padding"
+msgstr "Padding inferiore 16px"
 
-msgid "Delete"
-msgstr "Elimina"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px horizontal padding"
+msgstr "Padding orizzontale 16px"
 
-msgid "Preview"
-msgstr "Anteprima"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px margin on all sides"
+msgstr "Margine 16px su tutti i lati"
 
-msgid "Edit"
-msgstr "Modifica"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px padding on all sides"
+msgstr "Padding 16px su tutti i lati"
 
-msgid "Please fill in all required fields."
-msgstr "Compila tutti i campi obbligatori."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px top margin"
+msgstr "Margine superiore 16px"
 
-msgid "Error saving class."
-msgstr "Errore durante il salvataggio della classe."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px top padding"
+msgstr "Padding superiore 16px"
 
-msgid "No classes found."
-msgstr "Nessuna classe trovata."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "16px vertical padding"
+msgstr "Padding verticale 16px"
 
-msgid "Custom CSS"
-msgstr "CSS Personalizzato"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "32px margin on all sides"
+msgstr "Margine 32px su tutti i lati"
 
-msgid "Enter CSS to apply to this post:"
-msgstr "Inserisci il CSS da applicare a questo articolo:"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "3D rotation on hover"
+msgstr "Rotazione 3D al passaggio del mouse"
 
-msgid "Select Class"
-msgstr "Seleziona Classe"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "50% width of container"
+msgstr "50% della larghezza del contenitore"
 
-msgid "Search Classes"
-msgstr "Cerca Classi"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px bottom margin"
+msgstr "Margine inferiore 8px"
 
-msgid "Type to search..."
-msgstr "Scrivi per cercare..."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px horizontal padding"
+msgstr "Padding orizzontale 8px"
 
-msgid "Live Preview"
-msgstr "Anteprima Live"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px margin on all sides"
+msgstr "Margine 8px su tutti i lati"
 
-msgid "No classes found"
-msgstr "Nessuna classe trovata"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px padding on all sides"
+msgstr "Padding 8px su tutti i lati"
 
-msgid "Error: Only JSON files are allowed."
-msgstr "Errore: Sono consentiti solo file JSON."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px top margin"
+msgstr "Margine superiore 8px"
 
-msgid "Error: Upload failed."
-msgstr "Errore: Caricamento fallito."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "8px vertical padding"
+msgstr "Padding verticale 8px"
 
-msgid "Error: File exceeds maximum size of 2MB."
-msgstr "Errore: Il file supera la dimensione massima di 2MB."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid ":active"
+msgstr ":active"
 
-msgid "Error: Invalid file type."
-msgstr "Errore: Tipo di file non valido."
-
-msgid "Error: Invalid JSON file."
-msgstr "Errore: File JSON non valido."
-
-msgid "Import completed successfully!"
-msgstr "Importazione completata con successo!"
-
-msgid "Error: Data structure is invalid."
-msgstr "Errore: La struttura dei dati non è valida."
-
-msgid "All settings have been reset to default."
-msgstr "Tutte le impostazioni sono state ripristinate."
-
-msgid "ClassyBlocks - Settings"
-msgstr "ClassyBlocks - Impostazioni"
-
-msgid "CSS Frameworks"
-msgstr "Framework CSS"
-
-msgid "Enable CSS frameworks to make their classes available in the Gutenberg editor."
-msgstr "Attiva i framework CSS per avere le loro classi disponibili nell'editor Gutenberg."
-
-msgid "Enable"
-msgstr "Abilita"
-
-msgid "Display in editor"
-msgstr "Mostra nell'editor"
-
-msgid "Display in admin"
-msgstr "Mostra in admin"
-
-msgid "Tailwind Configuration"
-msgstr "Configurazione Tailwind"
-
-msgid "tailwind.config object in JSON format."
-msgstr "Oggetto tailwind.config in formato JSON."
-
-msgid "Backup & Tools"
-msgstr "Backup e Strumenti"
-
-msgid "Export Data (JSON)"
-msgstr "Esporta Dati (JSON)"
-
-msgid "Import Data"
-msgstr "Importa Dati"
-
-msgid "Upload a JSON file exported from another site."
-msgstr "Carica un file JSON esportato da un altro sito."
-
-msgid "Upload & Import JSON"
-msgstr "Carica e Importa JSON"
-
-msgid "Reset Settings"
-msgstr "Resetta Impostazioni"
-
-msgid "Are you sure you want to reset all settings? This action cannot be undone."
-msgstr "Sei sicuro di voler resettare tutte le impostazioni? Questa azione non può essere annullata."
-
-msgid "Delete all custom classes, settings, and Tailwind configuration."
-msgstr "Elimina tutte le classi personalizzate, le impostazioni e la configurazione Tailwind."
-
-msgid "Reset All Settings"
-msgstr "Resetta Tutte le Impostazioni"
-
-msgid "Save Settings"
-msgstr "Salva Impostazioni"
-
-msgid "Create and manage your custom CSS classes for Gutenberg."
-msgstr "Crea e gestisci le tue classi CSS personalizzate per Gutenberg."
-
-msgid "All"
-msgstr "Totali"
-
-msgid "With :hover"
-msgstr "Con :hover"
-
-msgid "With :focus"
-msgstr "Con :focus"
-
-msgid "Base only"
-msgstr "Solo base"
-
-msgid "New CSS Class"
-msgstr "Nuova Classe CSS"
-
-msgid "Search class..."
-msgstr "Cerca classe..."
-
-msgid "All packs"
-msgstr "Tutti i pack"
-
-msgid "No pack"
-msgstr "Senza pack"
-
-msgid "Preview:"
-msgstr "Anteprima:"
-
-msgid "Base"
-msgstr "Base"
-
-msgid ":hover"
-msgstr ":hover"
-
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
 msgid ":focus"
 msgstr ":focus"
 
-msgid "Loading classes..."
-msgstr "Caricamento classi..."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid ":hover"
+msgstr ":hover"
 
-msgid "Class Name"
-msgstr "Nome Classe"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid ":visited"
+msgstr ":visited"
 
-msgid "e.g. my-custom-class"
-msgstr "es. mia-classe-personalizzata"
-
-msgid "Without the dot (e.g. \"my-class\")"
-msgstr "Senza punto (es. \"mia-classe\")"
-
-msgid "Description"
-msgstr "Descrizione"
-
-msgid "Brief description of the class (e.g. \"Centers content\")"
-msgstr "Breve descrizione della classe (es. \"Centra il contenuto\")"
-
-msgid "Max 80 characters. Appears below the class name."
-msgstr "Max 80 caratteri. Appare sotto il nome della classe."
-
-msgid "CSS Code"
-msgstr "Codice CSS"
-
-msgid "color: red; font-size: 18px;"
-msgstr "color: red; font-size: 18px;"
-
-msgid "Optional. CSS applied on mouse hover."
-msgstr "Opzionale. CSS applicato al passaggio del mouse."
-
-msgid "Optional. CSS applied when the element receives focus."
-msgstr "Opzionale. CSS applicato quando l'elemento riceve il focus."
-
-msgid "Test Class"
-msgstr "Testa Classe"
-
-msgid "Save Class"
-msgstr "Salva Classe"
-
-msgid "Cancel"
-msgstr "Annulla"
-
-msgid "ClassyBlocks - Packs"
-msgstr "ClassyBlocks - Pack"
-
-msgid "Import, create, export and delete CSS class packs."
-msgstr "Importa, crea, esporta ed elimina pack di classi CSS."
-
-msgid "Import Pack"
-msgstr "Importa Pack"
-
-msgid "Create Pack"
-msgstr "Crea Pack"
-
-msgid "Export All"
-msgstr "Esporta Tutto"
-
-msgid "No packs imported. Preset packs are loaded automatically."
-msgstr "Nessun pack importato. I pack preset vengono caricati automaticamente."
-
-msgid "Name"
-msgstr "Nome"
-
-msgid "Author"
-msgstr "Autore"
-
-msgid "Version"
-msgstr "Versione"
-
-msgid "Classes"
-msgstr "Classi"
-
-msgid "Imported on"
-msgstr "Importato il"
-
-msgid "Actions"
-msgstr "Azioni"
-
-msgid "Export"
-msgstr "Esporta"
-
-msgid "What are Packs?"
-msgstr "Cosa sono i Pack?"
-
-msgid "Packs are collections of CSS classes exportable as JSON files. Import packs created by others, export your classes to share between sites, or create new packs from existing classes."
-msgstr "I pack sono collezioni di classi CSS esportabili come file JSON. Puoi importare pack creati da altri, esportare le tue classi per condividerle tra siti, o creare nuovi pack dalle classi esistenti."
-
-msgid "Create New Pack"
-msgstr "Crea Nuovo Pack"
-
-msgid "Pack Name"
-msgstr "Nome Pack"
-
-msgid "e.g. My Custom Pack"
-msgstr "es. My Custom Pack"
-
-msgid "Slug"
-msgstr "Slug"
-
-msgid "my-custom-pack"
-msgstr "my-custom-pack"
-
-msgid "Unique identifier (letters, numbers and hyphens only)."
-msgstr "Identificatore univoco (solo lettere, numeri e trattini)."
-
-msgid "Select classes to include"
-msgstr "Seleziona classi da includere"
-
-msgid "Create Pack"
-msgstr "Crea Pack"
-
-msgid "Discover Studio Immens plugins"
-msgstr "Scopri i plugin Studio Immens"
-
-msgid "Modular tools to empower your WordPress."
-msgstr "Strumenti modulari per potenziare il tuo WordPress."
-
-msgid "Add custom CSS classes to Gutenberg blocks with live preview. Supports Bootstrap, Tailwind, Bulma and other CSS frameworks."
-msgstr "Aggiungi classi CSS personalizzate ai blocchi Gutenberg con anteprima live. Supporta Bootstrap, Tailwind, Bulma e altri framework CSS."
-
-msgid "Official site"
-msgstr "Sito ufficiale"
-
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
 msgid "AI-ready universal tool for professionals. Optimize your site for Large Language Models (LLM) and become the authoritative source for ChatGPT, Claude, Gemini and Perplexity."
 msgstr "Strumento AI-ready universale per professionisti. Ottimizza il tuo sito per i Large Language Model (LLM) e diventa la fonte autorevole per ChatGPT, Claude, Gemini e Perplexity."
 
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Absolute positioning relative to container"
+msgstr "Posizionamento assoluto rispetto al contenitore"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Actions"
+msgstr "Azioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Add custom CSS classes to Gutenberg blocks with live preview. Supports Bootstrap, Tailwind, Bulma and other CSS frameworks."
+msgstr "Aggiungi classi CSS personalizzate ai blocchi Gutenberg con anteprima live. Supporta Bootstrap, Tailwind, Bulma e altri framework CSS."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
 msgid "Advanced AIO SEO tool for keyword research on search engines and AI, with editorial planner and real-time competitive analysis."
 msgstr "Strumento SEO AIO avanzato per la ricerca keyword su motori di ricerca e AI, con pianificatore editoriale e analisi competitiva in tempo reale."
 
-msgid "Need help?"
-msgstr "Hai bisogno di aiuto?"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Aligns text to the left"
+msgstr "Allinea il testo a sinistra"
 
-msgid "Need help with ClassyBlocks? Check the documentation or contact us."
-msgstr "Hai bisogno di aiuto con ClassyBlocks? Consulta la documentazione o contattaci."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Aligns text to the right"
+msgstr "Allinea il testo a destra"
 
-msgid "Documentation"
-msgstr "Documentazione"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "All"
+msgstr "Totali"
 
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
 msgid "All Studio Immens plugins are developed with professional standards and regularly updated."
 msgstr "Tutti i plugin Studio Immens sono sviluppati con standard professionali e aggiornati regolarmente."
 
-msgid "Made with passion by Studio Immens."
-msgstr "Sviluppato con passione da Studio Immens."
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "All packs"
+msgstr "Tutti i pack"
 
-msgid "Duplicate"
-msgstr "Duplica"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "All settings have been reset to default."
+msgstr "Tutte le impostazioni sono state ripristinate."
 
-msgid "Class duplicated as"
-msgstr "Classe duplicata come"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Animated outline on hover"
+msgstr "Contorno animato al passaggio del mouse"
 
-msgid "Class deleted"
-msgstr "Classe eliminata"
-
-msgid "Class created!"
-msgstr "Classe creata!"
-
-msgid "Class updated!"
-msgstr "Classe aggiornata!"
-
-msgid "Delete this class?"
-msgstr "Eliminare questa classe?"
-
-msgid "Connection error"
-msgstr "Errore di connessione"
-
-msgid "PRO animations bring your classes to life. Discover them!"
-msgstr "Le animazioni PRO danno vita alle tue classi. Scoprile!"
-
-msgid "Edit CSS Class"
-msgstr "Modifica Classe CSS"
-
-msgid "Import error"
-msgstr "Errore importazione"
-
-msgid "Export error"
-msgstr "Errore esportazione"
-
-msgid "Delete this pack? All classes belonging to this pack will be permanently deleted."
-msgstr "Eliminare questo pack? Tutte le classi appartenenti a questo pack verranno eliminate definitivamente."
-
-msgid "Delete error"
-msgstr "Errore eliminazione"
-
-msgid "Create pack error"
-msgstr "Errore creazione pack"
-
-msgid "No classes available."
-msgstr "Nessuna classe disponibile."
-
-msgid "already in a pack"
-msgstr "già in un pack"
-
-msgid "Fill in all fields."
-msgstr "Compila tutti i campi."
-
-msgid "Select at least one class."
-msgstr "Seleziona almeno una classe."
-
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/editor.js
 msgid "Animations"
 msgstr "Animazioni"
 
-msgid "total classes"
-msgstr "classi totali"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Are you sure you want to reset all settings? This action cannot be undone."
+msgstr "Sei sicuro di voler resettare tutte le impostazioni? Questa azione non può essere annullata."
 
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Author"
+msgstr "Autore"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Auto"
+msgstr "Auto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Automatic height based on content"
+msgstr "Altezza automatica in base al contenuto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Automatic width based on content"
+msgstr "Larghezza automatica in base al contenuto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Backup & Tools"
+msgstr "Backup e Strumenti"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Base"
+msgstr "Base"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Base only"
+msgstr "Solo base"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Blue text on focus"
+msgstr "Testo blu al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Bold text"
+msgstr "Testo in grassetto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Bold text on hover"
+msgstr "Testo in grassetto al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Bold weight on active"
+msgstr "Grassetto quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Brief description of the class (e.g. \"Centers content\")"
+msgstr "Breve descrizione della classe (es. \"Centra il contenuto\")"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Brighten on focus"
+msgstr "Luminosità aumentata al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Brings to front (level 1)"
+msgstr "Porta in primo piano (livello 1)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Brings to front (level 10)"
+msgstr "Porta in primo piano (livello 10)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "CSS Code"
+msgstr "Codice CSS"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "CSS Frameworks"
+msgstr "Framework CSS"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Cancel"
+msgstr "Annulla"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Capitalizes first letter of each word"
+msgstr "Mette in maiuscolo la prima lettera di ogni parola"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Centers block horizontally"
+msgstr "Centra il blocco orizzontalmente"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Centers content on both axes"
+msgstr "Centra il contenuto su entrambi gli assi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Centers text"
+msgstr "Centra il testo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Changes cursor to hand (clickable)"
+msgstr "Cambia il cursore in mano (cliccabile)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Changes to primary color on hover"
+msgstr "Cambia al colore primario al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Class Name"
+msgstr "Nome Classe"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Class created!"
+msgstr "Classe creata!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Class deleted"
+msgstr "Classe eliminata"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Class duplicated as"
+msgstr "Classe duplicata come"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Class updated!"
+msgstr "Classe aggiornata!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/editor.js
+msgid "Classes"
+msgstr "Classi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "ClassyBlocks"
+msgstr "ClassyBlocks"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "ClassyBlocks - Packs"
+msgstr "ClassyBlocks - Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "ClassyBlocks - Settings"
+msgstr "ClassyBlocks - Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "ClassyBlocks Pro"
+msgstr "ClassyBlocks Pro"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "ClassyBlocks requires WordPress 5.0 or higher. Your version is %s."
+msgstr "ClassyBlocks richiede WordPress 5.0 o versione successiva. La tua versione %s."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Connection error"
+msgstr "Errore di connessione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Converts text to UPPERCASE"
+msgstr "Converte il testo in MAIUSCOLO"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Converts text to lowercase"
+msgstr "Converte il testo in minuscolo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Create New Pack"
+msgstr "Crea Nuovo Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Create Pack"
+msgstr "Crea Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Create and manage your custom CSS classes for Gutenberg."
+msgstr "Crea e gestisci le tue classi CSS personalizzate per Gutenberg."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Create pack error"
+msgstr "Errore creazione pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Creates a flexible container"
+msgstr "Crea un contenitore flessibile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Creates a grid container"
+msgstr "Crea un contenitore grid"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Creates an inline flexible container"
+msgstr "Crea un contenitore flessibile inline"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Custom CSS"
+msgstr "CSS Personalizzato"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Dark background on hover"
+msgstr "Sfondo scuro al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Decreases opacity on hover"
+msgstr "Riduce l'opacità al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Default shadow"
+msgstr "Ombra predefinita"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Default text size"
+msgstr "Dimensione testo predefinita"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Delete"
+msgstr "Elimina"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Delete all custom classes, settings, and Tailwind configuration."
+msgstr "Elimina tutte le classi personalizzate, le impostazioni e la configurazione Tailwind."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Delete error"
+msgstr "Errore eliminazione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Delete this class?"
+msgstr "Eliminare questa classe?"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Delete this pack? All classes belonging to this pack will be permanently deleted."
+msgstr "Eliminare questo pack? Tutte le classi appartenenti a questo pack verranno eliminate definitivamente."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Description"
+msgstr "Descrizione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Dim on active"
+msgstr "Scurisce quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Discover ClassyBlocks Pro"
+msgstr "Scopri ClassyBlocks Pro"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Discover Studio Immens plugins"
+msgstr "Scopri i plugin Studio Immens"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Display in admin"
+msgstr "Mostra in admin"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Display in editor"
+msgstr "Mostra nell'editor"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Displays as a block element"
+msgstr "Visualizza come elemento block"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Displays as an inline block"
+msgstr "Visualizza come inline block"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Distributes items with space between"
+msgstr "Distribuisce gli elementi con spazio tra loro"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Double large text"
+msgstr "Testo doppio grande"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Duplicate"
+msgstr "Duplica"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Edit"
+msgstr "Modifica"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Edit CSS Class"
+msgstr "Modifica Classe CSS"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Effects Pack"
+msgstr "Pack Effetti"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Elevates shadow on hover"
+msgstr "Alza l'ombra al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Enable"
+msgstr "Abilita"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Enable CSS frameworks to make their classes available in the Gutenberg editor."
+msgstr "Attiva i framework CSS per avere le loro classi disponibili nell'editor Gutenberg."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Enter CSS to apply to this post:"
+msgstr "Inserisci il CSS da applicare a questo articolo:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error saving class."
+msgstr "Errore durante il salvataggio della classe."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: Data structure is invalid."
+msgstr "Errore: La struttura dei dati non è valida."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: File exceeds maximum size of 2MB."
+msgstr "Errore: Il file supera la dimensione massima di 2MB."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: Invalid JSON file."
+msgstr "Errore: File JSON non valido."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: Invalid file type."
+msgstr "Errore: Tipo di file non valido."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: Only JSON files are allowed."
+msgstr "Errore: Sono consentiti solo file JSON."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Error: Upload failed."
+msgstr "Errore: Caricamento fallito."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/studioimmens-css-block.js
+msgid "Es: body { background: red; }"
+msgstr "Es: body { background: red; }"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Expand on hover"
+msgstr "Espandi al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Expand slightly on focus"
+msgstr "Espandi leggermente al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Export"
+msgstr "Esporta"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Export All"
+msgstr "Esporta Tutto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Export Data (JSON)"
+msgstr "Esporta Dati (JSON)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Export error"
+msgstr "Errore esportazione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Extra large text"
+msgstr "Testo extra grande"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Fill in all fields."
+msgstr "Compila tutti i campi."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Flex items in horizontal row"
+msgstr "Elementi flex in riga orizzontale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Flex items in vertical column"
+msgstr "Elementi flex in colonna verticale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Flex items wrap to next line"
+msgstr "Elementi flex su riga successiva"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Float up on active"
+msgstr "Sale verso l'alto quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Focus ring with shadow"
+msgstr "Anello di focus con ombra"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Focused border highlight"
+msgstr "Evidenziazione del bordo al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Free Performance Audit for Your WordPress Site"
+msgstr "Audit gratuito delle prestazioni per il tuo sito WordPress"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Full viewport height"
+msgstr "Altezza dell'intero viewport"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Fully rounded corners (circle)"
+msgstr "Angoli completamente arrotondati (cerchio)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Gentle float on hover"
+msgstr "Fluttuazione delicata al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Get a complete analysis of your site speed, Core Web Vitals, and optimization opportunities — no strings attached."
+msgstr "Ottieni un'analisi completa della velocità del tuo sito, delle Core Web Vitals e delle opportunità di ottimizzazione — senza impegno."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Glow effect on hover"
+msgstr "Effetto glow al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Glow on active"
+msgstr "Glow quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Grid with 2 equal columns"
+msgstr "Grid con 2 colonne uguali"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Grid with 3 equal columns"
+msgstr "Grid con 3 colonne uguali"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Heavier weight on focus"
+msgstr "Peso maggiore al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Hides overflowing content"
+msgstr "Nasconde il contenuto in eccesso"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Hides the element completely"
+msgstr "Nasconde completamente l'elemento"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Highlighted border on hover"
+msgstr "Bordo evidenziato al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Hosting, caching & CDN recommendations"
+msgstr "Raccomandazioni su hosting, caching e CDN"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Import Data"
+msgstr "Importa Dati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Import Pack"
+msgstr "Importa Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Import completed successfully!"
+msgstr "Importazione completata con successo!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Import error"
+msgstr "Errore importazione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Import, create, export and delete CSS class packs."
+msgstr "Importa, crea, esporta ed elimina pack di classi CSS."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Imported on"
+msgstr "Importato il"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Increased contrast on hover"
+msgstr "Contrasto aumentato al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Increases brightness on hover"
+msgstr "Aumenta la luminosità al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Inset border on active"
+msgstr "Bordo inset quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Inset shadow on focus"
+msgstr "Ombra inset al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Interactive"
+msgstr "Interattivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Interactive Effects"
+msgstr "Effetti interattivi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Italic text"
+msgstr "Testo in corsivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Large container max-width 960px"
+msgstr "Contenitore grande max-width 960px"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Large gap between flex/grid items"
+msgstr "Spazio ampio tra elementi flex/grid"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Large prominent shadow"
+msgstr "Ombra grande e prominente"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Large text"
+msgstr "Testo grande"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Layout Pack"
+msgstr "Pack Layout"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Learn More"
+msgstr "Scopri di più"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Lifts with shadow on hover"
+msgstr "Si solleva con ombra al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Light background on focus"
+msgstr "Sfondo chiaro al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Light blue background on hover"
+msgstr "Sfondo azzurro chiaro al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Light font weight"
+msgstr "Peso del font leggero"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Lighter weight for visited links"
+msgstr "Peso minore per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Link styling with underline"
+msgstr "Stile link con sottolineatura"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Live Preview"
+msgstr "Anteprima Live"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Loading classes..."
+msgstr "Caricamento classi..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Lower opacity for visited links"
+msgstr "Opacità ridotta per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Made by"
+msgstr "Realizzato da"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Made with passion by Studio Immens."
+msgstr "Sviluppato con passione da Studio Immens."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Makes element completely transparent"
+msgstr "Rende l'elemento completamente trasparente"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Makes element fully opaque"
+msgstr "Rende l'elemento completamente opaco"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Makes element semi-transparent"
+msgstr "Rende l'elemento semi-trasparente"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Max 80 characters. Appears below the class name."
+msgstr "Max 80 caratteri. Appare sotto il nome della classe."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Medium container max-width 720px"
+msgstr "Contenitore medio max-width 720px"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Medium gap between flex/grid items"
+msgstr "Spazio medio tra elementi flex/grid"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Medium light gray border"
+msgstr "Bordo grigio chiaro medio"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Medium shadow"
+msgstr "Ombra media"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Moderately rounded corners"
+msgstr "Angoli moderatamente arrotondati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Modular tools to empower your WordPress."
+msgstr "Strumenti modulari per potenziare il tuo WordPress."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Name"
+msgstr "Nome"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "New CSS Class"
+msgstr "Nuova Classe CSS"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "No border"
+msgstr "Nessun bordo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "No classes available."
+msgstr "Nessuna classe disponibile."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "No classes found"
+msgstr "Nessuna classe trovata"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "No classes found."
+msgstr "Nessuna classe trovata."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "No pack"
+msgstr "Senza pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "No packs imported. Preset packs are loaded automatically."
+msgstr "Nessun pack importato. I pack preset vengono caricati automaticamente."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Normal font weight"
+msgstr "Peso del font normale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Normal line height"
+msgstr "Interlinea normale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Official site"
+msgstr "Sito ufficiale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Optional. CSS applied on mouse hover."
+msgstr "Opzionale. CSS applicato al passaggio del mouse."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Optional. CSS applied to visited links."
+msgstr "Opzionale. CSS applicato ai link visitati."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Optional. CSS applied when element is clicked/active."
+msgstr "Opzionale. CSS applicato quando l'elemento viene cliccato/è attivo."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Optional. CSS applied when the element receives focus."
+msgstr "Opzionale. CSS applicato quando l'elemento riceve il focus."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Outline on active"
+msgstr "Contorno quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "PRO animations bring your classes to life. Discover them!"
+msgstr "Le animazioni PRO danno vita alle tue classi. Scoprile!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Pack"
+msgstr "Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Pack Name"
+msgstr "Nome Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Packs are collections of CSS classes exportable as JSON files. Import packs created by others, export your classes to share between sites, or create new packs from existing classes."
+msgstr "I pack sono collezioni di classi CSS esportabili come file JSON. Puoi importare pack creati da altri, esportare le tue classi per condividerle tra siti, o creare nuovi pack dalle classi esistenti."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Personalized action plan from our team"
+msgstr "Piano d'azione personalizzato dal nostro team"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Please fill in all required fields."
+msgstr "Compila tutti i campi obbligatori."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Press down effect on hover"
+msgstr "Effetto pressione al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Press down on active"
+msgstr "Effetto pressione quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Prevents text from wrapping"
+msgstr "Impedisce il ritorno a capo del testo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Preview"
+msgstr "Anteprima"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Preview:"
+msgstr "Anteprima:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Primary color on hover"
+msgstr "Colore primario al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Purple background for visited links"
+msgstr "Sfondo viola per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Purple border for visited links"
+msgstr "Bordo viola per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Purple focus ring"
+msgstr "Anello di focus viola"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Purple text color on hover"
+msgstr "Testo viola al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Purple underline for visited links"
+msgstr "Sottolineatura viola per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Pushes element to the right"
+msgstr "Spinge l'elemento verso destra"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Relative positioning (reference for absolute children)"
+msgstr "Posizionamento relativo (riferimento per i figli assoluti)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Relaxed line height"
+msgstr "Interlinea rilassata"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Removes all margins"
+msgstr "Rimuove tutti i margini"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Removes all padding"
+msgstr "Rimuove tutto il padding"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Removes any shadow"
+msgstr "Rimuove qualsiasi ombra"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Removes border"
+msgstr "Rimuove il bordo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Removes underline from text"
+msgstr "Rimuove la sottolineatura dal testo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "Request Free Audit →"
+msgstr "Richiedi audit gratuito →"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Reset All Settings"
+msgstr "Resetta Tutte le Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Reset Settings"
+msgstr "Resetta Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Resources"
+msgstr "Risorse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Rotate on active"
+msgstr "Ruota quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Rotates element 90 degrees"
+msgstr "Ruota l'elemento di 90 gradi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Saturated colors on hover"
+msgstr "Colori saturi al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Save Class"
+msgstr "Salva Classe"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Save Settings"
+msgstr "Salva Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Scale up on active"
+msgstr "Ingrandisci quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Scales element up 10%"
+msgstr "Ingrandisce l'elemento del 10%"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Scales up slightly on hover"
+msgstr "Ingrandisce leggermente al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/editor.js
 msgid "Scroll-driven animations (Fade, Slide, Zoom, Float, Bounce, Flip, Blur, Scale) are available in"
 msgstr "Le animazioni scroll-driven (Fade, Slide, Zoom, Float, Bounce, Flip, Blur, Scale) sono disponibili in"
 
-msgid "ClassyBlocks Pro"
-msgstr "ClassyBlocks Pro"
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Scroll-driven animations, Pack Manager & more."
+msgstr "Animazioni guidate dallo scroll, Pack Manager e altro."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/editor.js
+msgid "Search Classes"
+msgstr "Cerca Classi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Search class..."
+msgstr "Cerca classe..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Select Class"
+msgstr "Seleziona Classe"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Select at least one class."
+msgstr "Seleziona almeno una classe."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Select classes to include"
+msgstr "Seleziona classi da includere"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Sepia tone on hover"
+msgstr "Tonalità seppia al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Shows scrollbars when needed"
+msgstr "Mostra le barre di scorrimento quando necessario"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Skew on active"
+msgstr "Inclinazione quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Skew on hover"
+msgstr "Inclinazione al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slide on active"
+msgstr "Scorri quando è attivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slide right on focus"
+msgstr "Scorri a destra al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slight rotation on focus"
+msgstr "Leggera rotazione al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slight rotation on hover"
+msgstr "Leggera rotazione al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slight rounded corners"
+msgstr "Angoli leggermente arrotondati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slight scale on focus"
+msgstr "Leggero ingrandimento al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slightly rounded corners"
+msgstr "Angoli lievemente arrotondati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Slightly smaller for visited links"
+msgstr "Leggermente più piccolo per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Slug"
+msgstr "Slug"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Small container max-width 540px"
+msgstr "Contenitore piccolo max-width 540px"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Small gap between flex/grid items"
+msgstr "Spazio piccolo tra elementi flex/grid"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Small subtle shadow"
+msgstr "Ombra piccola e sottile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Small text"
+msgstr "Testo piccolo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Smaller text for visited links"
+msgstr "Testo più piccolo per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Smooth transition on all properties"
+msgstr "Transizione fluida su tutte le proprietà"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Soft glow on focus"
+msgstr "Glow morbido al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Spacing Pack"
+msgstr "Pack Spaziatura"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Strikethrough for visited links"
+msgstr "Barrato per i link visitati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Strikethrough text"
+msgstr "Testo barrato"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Studio Immens"
+msgstr "Studio Immens"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/assistenza.php
+msgid "TTFB, Lighthouse score & page size breakdown"
+msgstr "TTFB, punteggio Lighthouse e dimensioni della pagina"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Tailwind Configuration"
+msgstr "Configurazione Tailwind"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Takes all available space"
+msgstr "Occupa tutto lo spazio disponibile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Test Class"
+msgstr "Testa Classe"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Thick custom outline on focus"
+msgstr "Contorno personalizzato spesso al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Thin light gray border"
+msgstr "Bordo grigio chiaro sottile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Tight line height"
+msgstr "Interlinea compatta"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Truncates overflowing text with ellipsis"
+msgstr "Tronca il testo in eccesso con i puntini"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "Type to search..."
+msgstr "Scrivi per cercare..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Typography Pack"
+msgstr "Pack Tipografia"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Underline from center on hover"
+msgstr "Sottolineatura dal centro al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Underline on focus"
+msgstr "Sottolineatura al focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Underline on hover"
+msgstr "Sottolineatura al passaggio del mouse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Underlines text"
+msgstr "Sottolinea il testo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Unique identifier (letters, numbers and hyphens only)."
+msgstr "Identificatore univoco (solo lettere, numeri e trattini)."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Upload & Import JSON"
+msgstr "Carica e Importa JSON"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "Upload a JSON file exported from another site."
+msgstr "Carica un file JSON esportato da un altro sito."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Utility classes for display, flexbox, grid and positioning."
+msgstr "Classi utility per display, flexbox, grid e posizionamento."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Utility classes for hover, focus, active and visited states: glow, border, contrast and interactive feedback."
+msgstr "Classi utility per stati hover, focus, active e visited: glow, bordo, contrasto e feedback interattivo."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Utility classes for margin, padding, width, height and gaps."
+msgstr "Classi utility per margini, padding, larghezza, altezza e spaziature."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Utility classes for shadows, opacity, borders and rounded corners."
+msgstr "Classi utility per ombre, opacità, bordi e angoli arrotondati."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Utility classes for typography: alignment, weight, size and decoration."
+msgstr "Classi utility per la tipografia: allineamento, peso, dimensione e decorazione."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "Version"
+msgstr "Versione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Very rounded corners"
+msgstr "Angoli molto arrotondati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/includes/class-pack-manager.php
+msgid "Visible focus ring when selected"
+msgstr "Anello di focus visibile quando selezionato"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "What are Packs?"
+msgstr "Cosa sono i Pack?"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "With :active"
+msgstr "Con :active"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "With :focus"
+msgstr "Con :focus"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "With :hover"
+msgstr "Con :hover"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "With :visited"
+msgstr "Con :visited"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "Without the dot (e.g. \"my-class\")"
+msgstr "Senza punto (es. \"mia-classe\")"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "ac"
+msgstr "ac"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "already in a pack"
+msgstr "già in un pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "base"
+msgstr "base"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "color: red; font-size: 18px;"
+msgstr "color: red; font-size: 18px;"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "e.g. My Custom Pack"
+msgstr "es. My Custom Pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/admin-ui.php
+msgid "e.g. my-custom-class"
+msgstr "es. mia-classe-personalizzata"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "fo"
+msgstr "fo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "ho"
+msgstr "ho"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/packs-page.php
+msgid "my-custom-pack"
+msgstr "my-custom-pack"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/admin/settings.php
+msgid "tailwind.config object in JSON format."
+msgstr "Oggetto tailwind.config in formato JSON."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/assets/editor.js
+msgid "total classes"
+msgstr "classi totali"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/studio-immens-css-classes/studio-immens-css-classes.php
+msgid "vi"
+msgstr "vi"
+
