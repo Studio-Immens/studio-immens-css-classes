@@ -16,6 +16,7 @@
 - 📦 **WordPress.org:** [wordpress.org/plugins/studio-immens-css-classes](https://wordpress.org/plugins/studio-immens-css-classes)
 - ⭐ **Pro Version (ClassyBlocks Pro):** [studioimmens.com/classyblocks-pro](https://studioimmens.com/classyblocks-pro)
 - 💻 **GitHub:** [github.com/Immens95/studio-immens-css-classes](https://github.com/Immens95/studio-immens-css-classes)
+- 📖 **Documentazione:** [docs.studioimmens.com/classyblocks](https://docs.studioimmens.com/classyblocks/)
 
 ---
 
