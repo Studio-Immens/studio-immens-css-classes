@@ -3,7 +3,7 @@
 Plugin Name: ClassyBlocks — Custom CSS Classes, Design System & Live Preview for Gutenberg
 Plugin URI: https://studioimmens.com/classyblocks-pro/
 Description: Stop fighting with CSS. Create reusable classes with live preview, apply in one click, and ship sites faster with 9 built-in frameworks (Bootstrap, Tailwind). Zero bloat.
-Version: 2.3.6
+Version: 2.3.7
 Requires at least:  5.8  
 Tested up to:       7.0  
 Requires PHP:       7.4
@@ -22,7 +22,7 @@ add_filter( 'wp_consent_api_registered_' . plugin_basename( __FILE__ ), '__retur
 // === FILE PRINCIPALE: studio-immens-css-classes.php ===
 define('SI_CSS_CLASS_PATH', plugin_dir_path(__FILE__));
 define('SI_CSS_CLASS_URL', plugin_dir_url(__FILE__));
-define('SI_CSS_CLASS_VERSION', '2.3.6');
+define('SI_CSS_CLASS_VERSION', '2.3.7');
 
 
 // Frameworks CSS versions
@@ -1103,3 +1103,22 @@ function SICC_extract_css_selectors($css) {
     
     return $selectors;
 }
+
+// === LINK RAPIDI NELLA PAGINA PLUGIN ===
+add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), function( $links ) {
+    $prepend = array(
+        'dashboard' => '<a href="' . esc_url( admin_url( 'admin.php?page=studioimmens-css' ) ) . '">' . esc_html__( 'Dashboard', 'studio-immens-css-classes' ) . '</a>',
+        'packs'     => '<a href="' . esc_url( admin_url( 'admin.php?page=studioimmens-css-packs' ) ) . '">' . esc_html__( 'Pack', 'studio-immens-css-classes' ) . '</a>',
+    );
+    $append = array(
+        'settings' => '<a href="' . esc_url( admin_url( 'admin.php?page=studioimmens-css-settings' ) ) . '">' . esc_html__( 'Settings', 'studio-immens-css-classes' ) . '</a>',
+    );
+    return array_merge( $prepend, $links, $append );
+} );
+
+add_filter( 'plugin_row_meta', function( $meta, $file ) {
+    if ( plugin_basename( __FILE__ ) === $file ) {
+        $meta[] = '<a href="https://docs.studioimmens.com/classyblocks/" target="_blank" rel="noopener">' . esc_html__( 'Documentation', 'studio-immens-css-classes' ) . '</a>';
+    }
+    return $meta;
+}, 10, 2 );
