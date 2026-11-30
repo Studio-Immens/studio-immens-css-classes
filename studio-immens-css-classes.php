@@ -3,7 +3,7 @@
 Plugin Name: ClassyBlocks — Custom CSS Classes, Design System & Live Preview for Gutenberg
 Plugin URI: https://studioimmens.com/classyblocks-pro/
 Description: Stop fighting with CSS. Create reusable classes with live preview, apply in one click, and ship sites faster with 9 built-in frameworks (Bootstrap, Tailwind). Zero bloat.
-Version: 2.3.7
+Version: 2.3.8
 Requires at least:  5.8  
 Tested up to:       7.0  
 Requires PHP:       7.4
